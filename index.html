@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Francesco Garofalo - Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Francesco Garofalo</div>
+        <div class="menu-toggle" onclick="toggleMenu()">
+           <div class="bar"></div>
+           <div class="bar"></div>
+           <div class="bar"></div>
+        </div>
+    </nav>
+
+    <div class="menu-container" id="menu">
+        <ul class="menu-items">
+            <li><a href="#about" onclick="toggleMenu()">Chi Sono</a></li>
+            <li><a href="#skills" onclick="toggleMenu()">Le Mie Competenze</a></li>
+            <li><a href="#contact" onclick="toggleMenu()">Contatti</a></li>
+        </ul>
+    </div>
+
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Ciao, sono Francesco Garofalo,</h1>
+            <p class="hero-subtitle">Appassionato Web Developer Freelance.</p>
+            <div class="hero-actions">
+                <a href="#about" class="button primary-button">Scopri di più</a>
+                <a href="#contact" class="button secondary-button">Contattami</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2>Chi Sono</h2>
+        <p>Mi chiamo Francesco Garofalo e sono un web developer freelance con una forte passione per la creazione di esperienze web innovative e funzionali. Il mio obiettivo è trasformare idee in realtà digitali, sviluppando siti web moderni, veloci e completamente responsive. Credo nell'importanza di un design pulito, di un codice efficiente e di un'esperienza utente intuitiva.</p>
+        <p>Anche se questo è il mio portfolio iniziale, rappresenta il mio impegno e la mia dedizione al mondo dello sviluppo web. Sono costantemente alla ricerca di nuove sfide e opportunità per crescere professionalmente e mettere a frutto le mie competenze.</p>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Le Mie Competenze</h2>
+        <div class="skills-list">
+            <div class="skill-item fade-in delay-0">
+                <i class="fab fa-html5"></i>
+                <span>HTML5</span>
+            </div>
+            <div class="skill-item fade-in delay-1">
+                <i class="fab fa-css3-alt"></i>
+                <span>CSS3</span>
+            </div>
+            <div class="skill-item fade-in delay-2">
+                <i class="fab fa-js-square"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-item fade-in delay-3">
+                <i class="fas fa-code"></i>
+                <span>Sviluppo Responsive</span>
+            </div>
+            <div class="skill-item fade-in delay-4">
+                <i class="fas fa-tachometer-alt"></i>
+                <span>Ottimizzazione Performance</span>
+            </div>
+            <div class="skill-item fade-in delay-5">
+                <i class="fas fa-user-check"></i>
+                <span>Testing e Debugging</span>
+            </div>
+            
+            </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contattami</h2>
+        <p>Sono sempre aperto a nuove opportunità e collaborazioni. Se hai un progetto in mente o semplicemente vuoi saperne di più, non esitare a contattarmi!</p>
+        <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> <a href="mailto:Garofalofrancesco34@gmail.com">Garofalofrancesco34@gmail.com</a></p>
+            <p><i class="fas fa-phone"></i> +39 3886222558</p>
+            <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank">Il mio profilo LinkedIn</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Francesco Garofalo. Tutti i diritti riservati.</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+    // Debug: verifica che toggleMenu esista e funzioni
+    if (typeof toggleMenu === 'function') {
+        console.log('✅ toggleMenu esiste e funziona');
+    } else {
+        console.log('❌ toggleMenu NON esiste');
+        // Ricreiamo la funzione se manca
+        window.toggleMenu = function() {
+            const toggle = document.querySelector('.menu-toggle');
+            const container = document.querySelector('.menu-container');
+            if (toggle && container) {
+                toggle.classList.toggle('active');
+                container.classList.toggle('active');
+                console.log('Menu toggled (fallback)');
+            }
+        };
+    }
+</script>
+</body>
+</html>

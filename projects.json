@@ -1,0 +1,6 @@
+[
+    { "id": 1, "name": "Sito Portfolio", "category": "web" },
+    { "id": 2, "name": "App ToDo", "category": "app" },
+    { "id": 3, "name": "E-commerce", "category": "web" },
+    { "id": 4, "name": "Weather App", "category": "app" }
+]
