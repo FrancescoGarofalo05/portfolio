@@ -3,14 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Francesco Garofalo - Web Developer</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Francesco Garofalo - Full Stack Web Developer</title>
+    <meta name="description" content="Portfolio di Francesco Garofalo, Web Developer Full Stack. Esperto in PHP, MySQL, JavaScript e sviluppo di applicazioni web sicure.">
+    <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" integrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuRlEzO+tcaEPQogQ0KaoGN26/zrn20ImR1DfuLWnOo7aBA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
 
     <nav>
-        <div class="logo">Francesco Garofalo</div>
+        <div class="logo">
+            <a href="#hero">
+                <img src="./src/img/logo.png" alt="Francesco Garofalo Logo" style="height: 40px; width: auto;">
+                <span class="sr-only">Francesco Garofalo</span>
+            </a>
+        </div>
         <div class="menu-toggle" onclick="toggleMenu()">
            <div class="bar"></div>
            <div class="bar"></div>
@@ -21,7 +27,8 @@
     <div class="menu-container" id="menu">
         <ul class="menu-items">
             <li><a href="#about" onclick="toggleMenu()">Chi Sono</a></li>
-            <li><a href="#skills" onclick="toggleMenu()">Le Mie Competenze</a></li>
+            <li><a href="#skills" onclick="toggleMenu()">Competenze</a></li>
+            <li><a href="#projects" onclick="toggleMenu()">Progetti</a></li>
             <li><a href="#contact" onclick="toggleMenu()">Contatti</a></li>
         </ul>
     </div>
@@ -29,9 +36,9 @@
     <section id="hero" class="hero">
         <div class="hero-content">
             <h1>Ciao, sono Francesco Garofalo,</h1>
-            <p class="hero-subtitle">Appassionato Web Developer Freelance.</p>
+            <p class="hero-subtitle">Full Stack Web Developer & Problem Solver.</p>
             <div class="hero-actions">
-                <a href="#about" class="button primary-button">Scopri di più</a>
+                <a href="#projects" class="button primary-button">Vedi Progetti</a>
                 <a href="#contact" class="button secondary-button">Contattami</a>
             </div>
         </div>
@@ -39,8 +46,9 @@
 
     <section id="about" class="about">
         <h2>Chi Sono</h2>
-        <p>Mi chiamo Francesco Garofalo e sono un web developer freelance con una forte passione per la creazione di esperienze web innovative e funzionali. Il mio obiettivo è trasformare idee in realtà digitali, sviluppando siti web moderni, veloci e completamente responsive. Credo nell'importanza di un design pulito, di un codice efficiente e di un'esperienza utente intuitiva.</p>
-        <p>Anche se questo è il mio portfolio iniziale, rappresenta il mio impegno e la mia dedizione al mondo dello sviluppo web. Sono costantemente alla ricerca di nuove sfide e opportunità per crescere professionalmente e mettere a frutto le mie competenze.</p>
+        <p>Mi chiamo Francesco Garofalo e sono un web developer freelance con una forte passione per la creazione di applicazioni web robuste e scalabili. Trasformo idee complesse in realtà digitali funzionali, con un'attenzione maniacale alla **sicurezza** (SQL Injection, XSS) e alle **performance**.</p>
+        <p>Sviluppo siti web moderni, veloci e completamente responsive. Il mio stack principale include **PHP**, **MySQL** e **JavaScript**, e sono specializzato nella creazione di sistemi CMS personalizzati e piattaforme e-commerce sicure. Credo in un codice pulito, ben documentato e in un'esperienza utente intuitiva.</p>
+        <p>Questo portfolio raccoglie i miei progetti principali, che spaziano dal design front-end alla gestione di database relazionali e autenticazione sicura.</p>
     </section>
 
     <section id="skills" class="skills">
@@ -56,56 +64,192 @@
             </div>
             <div class="skill-item fade-in delay-2">
                 <i class="fab fa-js-square"></i>
-                <span>JavaScript</span>
+                <span>JavaScript (ES6+)</span>
             </div>
             <div class="skill-item fade-in delay-3">
+                <i class="fab fa-php"></i>
+                <span>PHP 8 (OOP, MVC)</span>
+            </div>
+            <div class="skill-item fade-in delay-4">
+                <i class="fas fa-database"></i>
+                <span>MySQL (PDO, Query)</span>
+            </div>
+            <div class="skill-item fade-in delay-5">
                 <i class="fas fa-code"></i>
                 <span>Sviluppo Responsive</span>
             </div>
-            <div class="skill-item fade-in delay-4">
+            <div class="skill-item fade-in delay-6">
+                <i class="fas fa-shield-alt"></i>
+                <span>Sicurezza Web (OWASP)</span>
+            </div>
+            <div class="skill-item fade-in delay-7">
                 <i class="fas fa-tachometer-alt"></i>
-                <span>Ottimizzazione Performance</span>
+                <span>Ottimizzazione SEO</span>
             </div>
-            <div class="skill-item fade-in delay-5">
-                <i class="fas fa-user-check"></i>
-                <span>Testing e Debugging</span>
-            </div>
-            
-            </div>
-    </section>
-
-    <section id="contact" class="contact">
-        <h2>Contattami</h2>
-        <p>Sono sempre aperto a nuove opportunità e collaborazioni. Se hai un progetto in mente o semplicemente vuoi saperne di più, non esitare a contattarmi!</p>
-        <div class="contact-info">
-            <p><i class="fas fa-envelope"></i> <a href="mailto:Garofalofrancesco34@gmail.com">Garofalofrancesco34@gmail.com</a></p>
-            <p><i class="fas fa-phone"></i> +39 3886222558</p>
-            <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/your-linkedin-profile" target="_blank">Il mio profilo LinkedIn</a></p>
         </div>
     </section>
 
+    <section id="projects" class="projects">
+        <h2>I Miei Progetti</h2>
+        <p class="section-subtitle">Una selezione dei miei lavori principali, dal front-end puro al back-end con database.</p>
+        <div id="projects-grid" class="projects-grid">
+            <div class="loading-spinner">Caricamento progetti...</div>
+        </div>
+    </section>
+
+    <!-- ==================== SEZIONE CONTATTI (MODALE) ==================== -->
+    <section id="contact" class="contact">
+        <h2>Contattami</h2>
+        <p>Sono sempre aperto a nuove opportunità e collaborazioni.</p>
+        <p style="margin-bottom: 30px;">Clicca il pulsante qui sotto per inviarmi un messaggio diretto. Risponderò entro 24 ore.</p>
+        
+        <button id="openContactFormBtn" class="primary-button" style="cursor: pointer; border: none; font-size: 1.1rem; padding: 14px 32px;">
+            <i class="fas fa-paper-plane"></i> Scrivimi ora
+        </button>
+
+        <div class="contact-info" style="margin-top: 40px;">
+            <p><i class="fab fa-github"></i> <a href="https://github.com/FrancescoGarofalo05" target="_blank" rel="noopener">GitHub</a></p>
+            <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/francesco-garofalo05" target="_blank" rel="noopener">LinkedIn</a></p>
+        </div>
+    </section>
+
+    <!-- ==================== MODALE FORM CONTATTI ==================== -->
+    <div id="contactModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModalBtn">&times;</span>
+            <h3>Inviami un messaggio</h3>
+            <p>Compila il form e ti risponderò al più presto.</p>
+            
+            <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="70cbb628-e4ad-4f94-b4e3-3f497dfae694">
+                <input type="hidden" name="from_name" value="Portfolio Francesco Garofalo">
+                <input type="hidden" name="subject" value="Nuovo messaggio dal Portfolio">
+                <input type="hidden" name="redirect" value="false">
+                <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+                <div class="form-group">
+                    <label for="name"><i class="fas fa-user"></i> Nome</label>
+                    <input type="text" id="name" name="name" placeholder="Mario Rossi" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                    <input type="email" id="email" name="email" placeholder="mario.rossi@email.it" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message"><i class="fas fa-comment"></i> Messaggio</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Descrivi il tuo progetto o la tua richiesta..." required></textarea>
+                </div>
+                
+                <button type="submit" id="submitFormBtn" class="primary-button" style="width: 100%;">
+                    <i class="fas fa-spinner fa-spin" id="loadingSpinner" style="display: none;"></i>
+                    <span id="btnText">Invia Messaggio</span>
+                </button>
+                
+                <div id="formMessage" style="margin-top: 15px; text-align: center;"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- ==================== MODALE PRIVACY & COOKIE ==================== -->
+    <div id="privacyModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closePrivacyModalBtn">&times;</span>
+            <h3>Privacy & Cookie</h3>
+            <p style="margin-bottom: 20px;">Informativa ai sensi dell'art. 13 del Regolamento UE 2016/679 (GDPR)</p>
+            
+            <div style="text-align: left; color: #ADB5BD; line-height: 1.7;">
+                <p><strong>Titolare del Trattamento:</strong> Francesco Garofalo</p>
+                
+                <p>Questo è un sito portfolio personale. <strong>Non utilizziamo cookie di profilazione</strong> e non raccogliamo dati personali se non quelli che fornisci volontariamente tramite il form contatti.</p>
+                
+                <p><strong>Dati Raccolti:</strong> Nome e Indirizzo Email (solo se invii un messaggio).</p>
+                
+                <p><strong>Finalità:</strong> Le tue informazioni vengono utilizzate esclusivamente per rispondere alla tua richiesta.</p>
+                
+                <p><strong>Conservazione:</strong> I dati non vengono conservati in alcun database. Il messaggio viene semplicemente inoltrato via email al sottoscritto.</p>
+                
+                <p><strong>Diritti:</strong> Puoi richiedere in qualsiasi momento la cancellazione dei tuoi dati scrivendo all'indirizzo presente nel form.</p>
+                
+                <p>Non vengono utilizzati servizi di terze parti per tracciamento o analytics.</p>
+            </div>
+            
+            <button id="closePrivacyBtn" class="primary-button" style="margin-top: 20px; width: 100%;">Ho Capito</button>
+        </div>
+    </div>
+
     <footer>
-        <p>&copy; 2025 Francesco Garofalo. Tutti i diritti riservati.</p>
+        <p>&copy; 2026 Francesco Garofalo. Tutti i diritti riservati.</p>
+        <p style="margin-top: 5px; font-size: 0.75rem;">
+            <a href="#" id="showPrivacyLink" style="color: #8B949E; text-decoration: none;">Privacy & Cookie</a>
+        </p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="./js/script.js"></script>
     <script>
-    // Debug: verifica che toggleMenu esista e funzioni
     if (typeof toggleMenu === 'function') {
         console.log('✅ toggleMenu esiste e funziona');
     } else {
-        console.log('❌ toggleMenu NON esiste');
-        // Ricreiamo la funzione se manca
+        console.log('❌ toggleMenu NON esiste - Ricreata Fallback');
         window.toggleMenu = function() {
             const toggle = document.querySelector('.menu-toggle');
             const container = document.querySelector('.menu-container');
             if (toggle && container) {
                 toggle.classList.toggle('active');
                 container.classList.toggle('active');
-                console.log('Menu toggled (fallback)');
             }
         };
     }
-</script>
+
+    // ==================== GESTIONE MODALE PRIVACY & COOKIE ====================
+    document.addEventListener('DOMContentLoaded', function() {
+        const privacyModal = document.getElementById('privacyModal');
+        const showPrivacyLink = document.getElementById('showPrivacyLink');
+        const closePrivacyModalBtn = document.getElementById('closePrivacyModalBtn');
+        const closePrivacyBtn = document.getElementById('closePrivacyBtn');
+
+        function openPrivacyModal(e) {
+            e.preventDefault();
+            if (privacyModal) {
+                privacyModal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closePrivacyModal() {
+            if (privacyModal) {
+                privacyModal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        if (showPrivacyLink) {
+            showPrivacyLink.addEventListener('click', openPrivacyModal);
+        }
+
+        if (closePrivacyModalBtn) {
+            closePrivacyModalBtn.addEventListener('click', closePrivacyModal);
+        }
+
+        if (closePrivacyBtn) {
+            closePrivacyBtn.addEventListener('click', closePrivacyModal);
+        }
+
+        // Chiudi cliccando fuori
+        window.addEventListener('click', function(e) {
+            if (e.target === privacyModal) {
+                closePrivacyModal();
+            }
+        });
+
+        // Chiudi con ESC
+        window.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && privacyModal && privacyModal.style.display === 'flex') {
+                closePrivacyModal();
+            }
+        });
+    });
+    </script>
 </body>
 </html>

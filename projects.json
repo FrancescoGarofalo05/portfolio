@@ -1,6 +1,37 @@
 [
-    { "id": 1, "name": "Sito Portfolio", "category": "web" },
-    { "id": 2, "name": "App ToDo", "category": "app" },
-    { "id": 3, "name": "E-commerce", "category": "web" },
-    { "id": 4, "name": "Weather App", "category": "app" }
+    {
+        "id": 1,
+        "name": "Antica Salumeria",
+        "category": "Landing Page",
+        "description": "Sito vetrina per una salumeria di Giugliano. Focus su design elegante, performance SEO e prenotazioni via WhatsApp. Sviluppato con HTML5, CSS3 e JavaScript.",
+        "icon": "🍖",
+        "technologies": ["HTML5", "CSS3", "JavaScript", "Swiper.js", "Mobile First"],
+        "github": "https://github.com/FrancescoGarofalo05/antica-salumeria",
+        "demo": "https://antica-salumeria.vercel.app",
+        "hasDemo": true
+    },
+    {
+        "id": 2,
+        "name": "StudioLex",
+        "category": "CMS Full-Stack",
+        "description": "Piattaforma multi-tenant per studi legali. Sistema di autenticazione a doppio livello (Admin/Dipendenti) con Passkey. CRUD articoli e isolamento dati per studio.",
+        "icon": "⚖️",
+        "technologies": ["PHP 8", "MySQL", "PDO", "MVC", "Sessioni", "Sicurezza"],
+        "github": "https://github.com/FrancescoGarofalo05/studiolex",
+        "demo": null,
+        "hasDemo": false,
+        "demoNote": "Progetto Full-Stack con database. Eseguito in locale con XAMPP. Codice disponibile su GitHub."
+    },
+    {
+        "id": 3,
+        "name": "Antiqua Barbae",
+        "category": "E-commerce",
+        "description": "E-commerce per prodotti da barba. Carrello persistente in LocalStorage, checkout sicuro con ricalcolo lato server e simulazione gateway di pagamento (Webhook).",
+        "icon": "💈",
+        "technologies": ["PHP", "MySQL", "JavaScript", "PDO", "LocalStorage", "API Webhook"],
+        "github": "https://github.com/FrancescoGarofalo05/antiqua-barbae",
+        "demo": null,
+        "hasDemo": false,
+        "demoNote": "Progetto Full-Stack con pagamento simulato. Eseguito in locale con XAMPP. Codice disponibile su GitHub."
+    }
 ]

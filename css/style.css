@@ -497,3 +497,359 @@ button:focus-visible,
 html {
     scroll-behavior: smooth;
 }
+
+/* ============================================
+   AGGIUNTE PORTFOLIO - SEZIONE PROGETTI E LOGO
+   ============================================ */
+
+/* Logo nella Navbar - INGRANDITO */
+.logo a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo img {
+    height: 55px;
+    width: auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+}
+
+/* Sezione Progetti */
+.projects {
+    padding: 60px 16px;
+    background-color: #0D1117;
+}
+
+.projects h2 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+    text-align: center;
+    color: #58A6FF;
+}
+
+.section-subtitle {
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    color: #ADB5BD;
+    font-size: 1.1rem;
+    text-align: center;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.project-card {
+    background: #161B22;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #30363D;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #58A6FF;
+    box-shadow: 0 12px 24px rgba(88, 166, 255, 0.1);
+}
+
+.project-icon {
+    font-size: 3rem;
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.project-title {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+    color: #FFFFFF;
+}
+
+.project-category-badge {
+    display: inline-block;
+    background: #238636;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    align-self: flex-start;
+}
+
+.project-desc {
+    color: #ADB5BD;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.tech-badge {
+    background: #21262D;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    color: #58A6FF;
+    font-weight: 500;
+    border: 1px solid #30363D;
+}
+
+.project-links {
+    display: flex;
+    gap: 20px;
+    margin-top: auto;
+    border-top: 1px solid #30363D;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+
+.project-link {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s ease;
+}
+
+.link-github {
+    color: #FFFFFF;
+}
+
+.link-github:hover {
+    color: #58A6FF;
+}
+
+.link-demo {
+    color: #8B949E;
+}
+
+.link-demo:hover {
+    color: #58A6FF;
+}
+
+.project-link i {
+    font-size: 1.1rem;
+}
+
+.badge-demo {
+    background: #8B4513;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.65rem;
+    font-weight: bold;
+    margin-left: 8px;
+    text-transform: uppercase;
+}
+
+/* Utility per screen reader */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}
+
+/* Loading e Errori Progetti */
+.loading-spinner {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 40px;
+    color: #8B949E;
+    font-size: 1.1rem;
+}
+
+.error-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #F85149;
+}
+
+/* Responsive per Progetti */
+@media (min-width: 768px) {
+    .logo img {
+        height: 60px;
+    }
+    
+    .projects {
+        padding: 80px 32px;
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .projects h2 {
+        font-size: 2.2rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .logo img {
+        height: 65px;
+    }
+    
+    .projects {
+        padding: 100px 40px;
+    }
+    
+    .projects-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (min-width: 1440px) {
+    .projects-grid {
+        max-width: 1300px;
+    }
+}
+
+/* ============================================
+   MODALE CONTATTI (WEB3FORMS) - AGGIUNTA FINALE
+   ============================================ */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(5px);
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #161B22;
+    margin: 20px;
+    padding: 30px;
+    border: 1px solid #30363D;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+    position: relative;
+    color: #FFFFFF;
+    text-align: left;
+    animation: modalFadeIn 0.3s ease;
+}
+
+@keyframes modalFadeIn {
+    from { opacity: 0; transform: translateY(-30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.close-modal {
+    color: #8B949E;
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.close-modal:hover {
+    color: #58A6FF;
+}
+
+.modal-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #58A6FF;
+}
+
+.modal-content p {
+    color: #ADB5BD;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #FFFFFF;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: #0D1117;
+    border: 1px solid #30363D;
+    border-radius: 8px;
+    color: #FFFFFF;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+    font-family: 'Arial', sans-serif;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #58A6FF;
+    box-shadow: 0 0 0 2px rgba(88, 166, 255, 0.2);
+}
+
+.success-message {
+    color: #238636;
+    background: rgba(35, 134, 54, 0.1);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #238636;
+}
+
+.error-message {
+    color: #F85149;
+    background: rgba(248, 81, 73, 0.1);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #F85149;
+}
+
+@media (max-width: 768px) {
+    .modal-content {
+        margin: 15px;
+        padding: 20px;
+    }
+}

@@ -1,0 +1,16 @@
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor (VS Code)
+.vscode/
+*.swp
+*.swo
+
+# File Temporanei
+*.tmp
+*.log
+
+# NON caricare le tue immagini private (opzionale, se sono pesanti)
+# src/img/logo.png (scommenta se vuoi tenerle locali)
